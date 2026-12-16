@@ -18,20 +18,20 @@ export type CampusZone =
   | 'Area Parkir & Gerbang';
 
 // Titik Pusat Presisi Kampus 2 UIN Antasari Banjarmasin (Jalan Pandarapan, Guntung Manggis)
-export const CAMPUS_CENTER: [number, number] = [-3.4742, 114.7775];
+export const CAMPUS_CENTER: [number, number] = [-3.4721, 114.7516];
 export const CAMPUS_DEFAULT_ZOOM = 17;
 
-// Zona Koordinat Presisi di dalam kompleks Jalan Pandarapan
+// Zona Koordinat Presisi di dalam kompleks Kampus 2 UIN Antasari
 export const CAMPUS_ZONE_COORDINATES: Record<
   CampusZone,
   { center: [number, number]; zoom: number }
 > = {
-  'Semua Area Kampus': { center: [-3.4742, 114.7775], zoom: 17 },
-  'Gedung Kuliah / Fakultas': { center: [-3.4732, 114.7778], zoom: 17.5 },
-  'Perpustakaan Pusat': { center: [-3.4745, 114.7772], zoom: 18 },
-  'Masjid Kampus': { center: [-3.4756, 114.7768], zoom: 18 },
-  'Kantin & Taman': { center: [-3.474, 114.7774], zoom: 18 },
-  'Area Parkir & Gerbang': { center: [-3.4718, 114.7785], zoom: 17.5 },
+  'Semua Area Kampus': { center: [-3.4721, 114.7516], zoom: 17 },
+  'Gedung Kuliah / Fakultas': { center: [-3.4711, 114.75095], zoom: 17.5 },
+  'Perpustakaan Pusat': { center: [-3.47170, 114.75234], zoom: 18 },
+  'Masjid Kampus': { center: [-3.47144, 114.75217], zoom: 18 },
+  'Kantin & Taman': { center: [-3.47203, 114.75041], zoom: 18 },
+  'Area Parkir & Gerbang': { center: [-3.47148, 114.75525], zoom: 17.5 },
 };
 
 export interface Item {
